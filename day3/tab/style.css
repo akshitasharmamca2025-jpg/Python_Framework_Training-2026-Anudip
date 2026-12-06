@@ -1,0 +1,82 @@
+/* Page setting clear karne ke liye */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* Main Navbar Border aur Box Container */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 4px solid #000000; /* Black outer border */
+    padding: 15px 25px;
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Oval Logo Design */
+.logo {
+    width: 90px;
+    height: 45px;
+    border: 3px solid #000000;
+    border-radius: 50%; /* Isse circle/oval shape banti hai */
+    background-color: transparent;
+}
+
+/* Links Layout */
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+}
+
+/* Vertical Separator Line (|) */
+.separator {
+    color: #000000;
+    font-size: 18px;
+    user-select: none;
+}
+
+/* Search Box Container */
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Search Input Field (Black Box) */
+.search-input {
+    width: 200px;
+    height: 35px;
+    border: 3px solid #000000;
+    background-color: transparent;
+    outline: none;
+    padding: 5px;
+}
+
+/* Search Button Text */
+.search-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #000000;
+    cursor: pointer;
+    font-weight: normal;
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <!-- Links the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script>
+        // loops?:
+        //execute statements untill condition will not false:
+        //types of loops in JS
+        // for, while, do-while
+       //for loop syntax
+       //for(start:condition:step){loop body}
+       
+       //print numbers from 1 to 5 using for loop.
+        //  for(i=1; i<=5; i++){
+        //     console.log(i)
+        //   }
+        
+         //write a program to print all even no b/w 1 to 20:
+        // for(i=1; i<=20; i++){
+        //     if(i %2==0){
+        //         console.log(i)
+        //     }
+        // }
+
+        //h/w
+        //1 print all prime numbers no 1 to 100
+        //2 sum of digits ex 234 : ans (2 + 3 + 4 = 9)
+        //check number is prime or mot.
+
+
+        //while loop
+        //syntax:
+        // var i = 1;
+        // while(i <= 5){
+        //     console.log(i);
+        //     i++;
+        // }
+
+        //h/w
+        //same questions by while loop
+
+
+
+        // imp : function?:
+        // func is block of code: it is used for code reusability.
+         //write once use many times.
+
+
+        //  types of function in js:
+        // 1. built-in: ( these func are already exists in programmin language. like alert(), console.log(), push(), etc.....)
+
+        // 2. used defined: ( user create their own function based on requirement. )
+
+        // a.) creating a function
+        function msg(){
+             console.log("this is my own function!...")
+         }
+        
+        // Note: function code will not be execute untill function will not call.
+        // calling a function
+        //msg()
+        //Msg() // you will get an error-: Uncaught ReferenceError: Msg is not defined
+        // console.log("i am out...")
+        // msg()
+
+        //finvtion with parameters
+
+
+        // the arguments onjectbis like but not an array
+        // function add(num1, num2){
+        //     console.log(num1 + num2)
+        // }
+
+        //add(10,'10') // 1010 in case, +
+        // add(10,'10') //100 in case, *
+        // add(10 + 5) //NaN
+
+        // add(10, 20, 30, 40) //30
+
+        // function add(num1, num2){
+        //     var num1 = arguments[0];
+        //     var num2 = arguments[1];
+        //     var num3 = arguments[2];
+        //     var num4 = arguments[3];
+
+        //     console.log(num1 + num2 + num3 + num4)
+        // }
+
+        // add(10, 20, 30, 40)
+        // all arguments values store into arguments object like [10, 20, 30, 40].
+
+
+
+
+        //rest parameter [...args ]
+        // function add(...args){
+        //     var values = args;
+        //     var total = 0
+        //     length = values.length;  //4
+        //     for(i=0; i<length; i++ ){    //0,1,2,3
+        //         total += values[i]
+        //     }
+        //     console.log(values)
+        //     console.log(total)
+        // }
+
+        // add(10, 20)
+
+
+
+        //many functions arguments
+        //  function add(num1,num2,num3=0){
+        //     console.log(num1 + num2 + num3)  
+        //  }
+
+       // add(10,20)  // output NaN  (becouse num3 is undefined.)
+        //add(1,2,3)  //6
+        //add(1,2)  //3
+       // add(10,20,5)  //35
+
+
+    //    function add(n1,n2){
+    //     result = n1 + n2;
+    //     return result;
+
+    //    }
+    
+    //    var output = add(10,20);
+    //    console.log(output);
+
+
+    // Variable scope
+    // Global & local
+    // var x = 10;
+    // function add(){
+    //    var y = 20;
+    //     console.log(x + y);  //30
+
+    // }
+    //   var y = 40;
+    //   add();
+    //   console.log(x + y);   // becouse y is a local variable and we cant use outside the function.
+    //   //add();
+
+
+      //block scope
+      // we can create variable using var, let and const.
+      //we can modify value of let but we cant modify value of const. - error: type error
+
+    //   var x = 10; // var has not a block scope
+    //   {
+    //       let y = 50;
+    //           y = 30;
+        
+    //       const z = 40;
+    //           //  z = 70;
+    //       console.log(x);  //10
+    //       console.log(y);  //30
+    //       console.log(z);  //type error becouse we can not modify value of const
+    //   }
+    //    console.log(x);
+
+
+
+    //closure ?
+    // a closure is a function having access to the parent scope. it preserve the data from outside.
+
+    // var global = "Universe";
+    // function outerFunc(){
+    //     var country = "India";
+    //     function innerFunc(){
+    //     var city = "Meerut";
+    //     console.log(city);
+    //     console.log(country);
+    //     console.log(global);
+    //     }
+    //     console.log("i am outer");
+    //    // innerFunc();
+    // }    
+    // outerFunc();
+
+
+
+    //Function Expression
+    // assign a function into a variable is called function expression.
+    // let sum = function add(){
+    //     return 10+20;
+    // }
+    //  let value = sum()
+    //  console.log(value)
+
+   // console.log(sum());
+
+
+
+   //Anonymous Function allow the creation of functions which have no specified name.
+   // can be stored in a variable
+  // can be returned in a function
+  // can be pass in a function
+
+
+
+   
+//    let sum = function (){
+//     return 10+20;
+//    }
+//    console.log(sum());
+
+   //Arrow function 
+    // shortest way to write a function
+    // let sum = ()=>{
+    //     return 10+20;
+    // }
+    // console.log(sum());
+
+    //An arrow function 
+    //IIFE (Immediately invoked function expression)
+
+     (()=>{ document.write("Education");})
+     ();  //Education
+
+
+//     ( ()=>{
+//         console.log("IIFE")
+
+//     }
+// )
+// (); //IITF
+
+
+
+
+
+ 
+
+
+ 
+
+    </script>
+
+</body>
+</html>
